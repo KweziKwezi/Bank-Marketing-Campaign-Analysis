@@ -2,7 +2,7 @@
 # Bank Marketing Campaign Analysis
 
 Exploratory data analysis of a Portuguese bank's telemarketing campaign, investigating why clients do or don't subscribe to a term deposit and which segments respond best to outreach. Built as an end-to-end pipeline: data cleaning → feature engineering → business-focused EDA → visualization → a written business report.
-
+Link to dashboard : https://bank-marketing-campaign-analysis-nsoslctiaka6f23jpknqfr.streamlit.app/
 ## Business problem
 
 - Why do some customers subscribe to term deposits while others do not?
